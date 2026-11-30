@@ -1,10 +1,10 @@
 {
   "version": "3.3",
-  "versionCode": 30745,
-  "commit": "676864286078a16b1bdb008034b0c251043cb803",
-  "commitShort": "67686428",
-  "apkSize": 8215658,
-  "apkSha256": "7d5b02addacae52429fb3fec0cbccea68779037d9b59620ee972eeea0113ecda",
+  "versionCode": 30747,
+  "commit": "a003f3c1233d81919e88e2810bf918c8c9abe119",
+  "commitShort": "a003f3c1",
+  "apkSize": 8217106,
+  "apkSha256": "6729d0968b78ad7a4aa7db2aee178e83b73cb937caa2101deb1e40a9ea4b2001",
   "apkUrl": "https://github.com/xx2901318208/K/releases/download/latest/K.apk",
-  "updatedAt": "2026-11-30T13:11:14+08:00"
+  "updatedAt": "2026-11-30T13:50:50+08:00"
 }
